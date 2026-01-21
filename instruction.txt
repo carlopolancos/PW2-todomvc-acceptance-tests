@@ -1,0 +1,7 @@
+installed node.js
+
+cd react-todomvc
+npm install
+npm run dev
+
+then run tests
